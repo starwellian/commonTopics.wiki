@@ -1,0 +1,1 @@
+The purpose of this Wiki is to allow me a place to hold the answers to some of the most common questions that I am asked so that I do not need to repeat the work and to give me a place to post without issues.
