@@ -18,6 +18,9 @@ Save the file to a known location and unzip if required.
 ## Method 3 - Simatic Automation Tool
 * Go here to download Simatic Automation Tool
 (https://support.industry.siemens.com/cs/document/98161300/simatic-automation-tool-the-commissioning-and-service-operation-tool-for-simatic-modules?dti=0&lc=en-US)
+<img width="1199" height="290" alt="image" src="https://github.com/user-attachments/assets/30eb7c3d-79c4-45a9-abf4-fc45c161c25b" />
+
+
 
 
 
