@@ -22,6 +22,15 @@ Setting up a Project Server allows multiple people/or a solo engineer to work on
 
 ## Version Control Interface
 
-Version Control Interface
+Version Control Interface allows you to use a local repository or you can use GIT, Subversion, etc...
+
+<img width="1201" height="598" alt="image" src="https://github.com/user-attachments/assets/29007302-824a-42df-a819-31dd6397b8d5" />
+
+Then run a comparison to see what was changed
+
+<img width="1201" height="637" alt="image" src="https://github.com/user-attachments/assets/91e5555a-e6e2-4d8e-91b6-a272cd045285" />
+
+Then decide whether to push the change into the repository or to pull from the repository
+
 
 
