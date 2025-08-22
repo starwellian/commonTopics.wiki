@@ -32,5 +32,8 @@ Then run a comparison to see what was changed
 
 Then decide whether to push the change into the repository or to pull from the repository
 
+<img width="1201" height="503" alt="image" src="https://github.com/user-attachments/assets/04481f55-8aa5-4da2-b2f4-69a7dd0e0146" />
+
+
 
 
