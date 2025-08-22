@@ -4,6 +4,11 @@ Going online or downloading to PLC - user will be visually notified of differenc
 The user can then compare the blocks/tags/data types to see what is different
 <img width="1199" height="631" alt="image" src="https://github.com/user-attachments/assets/e5375203-523b-4851-9bee-340498812bb0" />
 
+## Checksum Verification
+There are three checksums that can be read from the PLC - The Software Checksum(1), The Safety Checksum(2), and the Text Lists Checksum(3)
+<img width="1200" height="1684" alt="image" src="https://github.com/user-attachments/assets/d6be69c1-25d6-4521-bea0-e8b08c17949b" />
+<img width="1200" height="658" alt="image" src="https://github.com/user-attachments/assets/4fda4f36-0cbc-420d-a9d2-e3a9a4e4033f" />
+
 ## Project Server
 Setting up a Project Server allows multiple people/or a solo engineer to work on a project and flag the objects that are being edited - then check those back into the server with comments. Nice feature is you can roll back to a previous revision
 <img width="1200" height="614" alt="image" src="https://github.com/user-attachments/assets/aaaf4df6-8639-4d74-9968-92b43dd04ee8" />
